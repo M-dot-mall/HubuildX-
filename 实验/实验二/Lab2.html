@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang = "zh-CN">
+	<head>
+		<meta charset="utf-8">
+		<title> 用户注册 </title>
+	</head>
+	<!--基本信息模块-->
+	<body>
+		<h1> 用户注册界面 </h1>
+		<h2> 基本信息 </h2>
+		<p> 真实姓名：<input type = "text"></p>
+		<input type = "radio"name = "gender" id = "male">
+		<label for = "male">男</label>
+		<input type = "radio"name = "gender"id = "femal">
+		<p>兴趣爱好
+			<input type = "checkbox" id = "read"/>
+		<p> 性别：
+			<label for = "read">阅读</label>
+			<input type = "checkbox" id = "code"/>
+			<label for = "read">编程</label>
+			<input type = "checkbox" id = "sport"/>
+			<label for = "sport">运动</label>
+			<input type = "checkbox" id = "music"/>
+			<label for = "music">音乐</label>
+		</p>
+		<p> 对编程的兴趣程度（0-100）
+			<input type = "range"id = "rangeInput" min = "0" max = "100" value = "50"/>
+			<span id = "rangeValue">50</span>
+		<script>
+			const rangeInpur = document.getElementById('rangeInput');
+			const rangeValue = document.getElementById('rangeValue');
+			rangeInput.addEventListener('input',function(){
+				rangeValue.textContent = this.value;
+			})
+		</script>
+		</p>
+		<button>提交注册</button>
+		<button type = "reset">重置表单</button>
+		<p>&copy;2026 我的网站 版权所有</p>
+	</body>
+</html>
+		<label for = "female">女</label>
+		</p>
+		<p>出生日期：
+			 <input type = "data">
+		</p>
+		<p>手机号码：
+			<input type = "tel"placeholder = "请输入11位手机号码"/>
+		</p>
+	<!--账号信息模块-->
+		<h2> 账号信息</h2>
+		<p>用户名：
+			<input type = "text"placeholder = "2-6个汉字"/>
+		</p>
+		<p>登录密码
+			<input typre = "password"placeholder = "6-14个字符"/>
+		</p>
+		<p>确认密码
+			<input type = "password"/>
+		</p>
+		<p>电子邮箱
+			<input type = "email"placeholder = "如：xxx@example.com"/>
+		</p>
+	<!--其他信息模块-->
+		<h2> 其他信息 </h2>

@@ -1,0 +1,108 @@
+/* 全局样式:消除默认黑边,统一字体 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Microsoft Yahei","SimHei",sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    padding: 20px;
+    color: #00ff00;
+    background-color: #ffffff;
+}
+
+/* 标题样式 */
+h1 {
+    color: #aa55ff;
+    font-size: 32px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+h2 {
+    color: #ff5500;
+    font-size: 24px;
+    margin: 15px 0;
+    border-bottom: 2px solid #ffff00;
+    padding-bottom: 5px;
+}
+
+/* 段落样式 */
+p {
+    text-indent: 2em;
+    margin: 8px 0;
+}
+
+/* 图片样式 */
+img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 5px solid #5500ff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+/* 链接样式 */
+a{
+	color: #ff5500;
+	text-decoration: none;
+}
+a:hover{
+	color:#0055ff;
+	text-decoration:underline;
+}
+
+/* 列表样式 */
+ul {
+    margin-left: 2em;
+    margin-top: 10px;
+}
+li {
+    margin: 5px 0;
+}
+
+/* 改用 FLEX 布局（替代浮动）*/
+.container {
+    max-width: 800px;
+    background-color: #00aa7f;
+    padding: 20px;
+    border-radius: 8px;
+    margin: 0 auto 20px;
+    
+    /* Flex 左右布局 */
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.avatar-box {
+    /* 头像固定大小，不被挤压 */
+    flex-shrink: 0;
+}
+
+.info-box {
+    /* 占满剩余宽度 */
+    flex: 1;
+    max-width: 800px;
+    margin: 0 auto 20px;
+    padding: 0 10px;
+}
+
+/*响应式：手机端自动竖排*/
+@media (max-width: 768px) {
+    .container {
+        /* 小屏幕变为垂直排列 */
+        flex-direction: column;
+        text-align: center;
+    }
+    img {
+        width: 150px;
+        height: 150px;
+    }
+    p {
+        text-indent: 0;
+    }
+}

@@ -1,0 +1,123 @@
+/* 全局样式重置 */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family:"Microsoft Yahei",sans-serif;
+    color:#000000;
+}
+/* 导航栏核心样式 */
+.navbar{
+    display:flex;/* 开启flex布局 */
+    justify-content:space-between;/* logo和菜单左右分布 */
+    align-items: center;/* 垂直居中 */
+    background-color: #00ffff;
+    height:60px;/* 导航栏高度 */
+    padding:0 20px;/* 左右内边距 */
+    width:100%;/* 占满屏幕宽度 */
+    box-shadow:0 2px 5px rgba(0,0,0,1);/* 轻微阴影 */
+    position: relative; /* 为移动端菜单定位做准备 */
+}
+/* Logo样式 */
+.logo a{
+    color:#ff0000;
+    font-size:20px;
+    font-weight:bold;/* 粗体字 */
+    text-decoration:none;/* 去除下划 */线
+}
+/* 导航菜单:PC端始终展开 */
+.nav-menu{
+    display:flex;/* 菜单项横向排列 */
+    list-style:none;/* 消除列表默认原点 */
+}
+/* 菜单列表项 */
+.nav-menu li{
+    margin-left:25px;/* 菜单项之间的间距 */
+}
+/* 菜单链接样式 */
+.nav-menu a{
+    color: #000000;
+    text-decoration:none;/* 去除下划线 */
+    padding:8px 12px;/* 增大点击区域 */
+    border-radius:4px;/* 轻微圆角 */
+    transition:all 0.3s ease;/* 过渡效果 */
+}
+/* hover动画 */
+.nav-menu a:hover{
+    background-color: #ff0000;
+    color: #0055ff;
+    transform:translateY(-2px);/* 轻微上移,增强动画感 */
+}
+/* Logo伪元素 */
+.logo a::after{
+    content:"\00AE";
+    font-size:12px;
+    margin-left:5px;
+    color:#000000;
+}
+
+/* 移动端样式（宽度<=768px） */
+@media(max-width:768px){ /* 建议用768px作为移动端分界，更贴合主流设备 */
+    /* 导航栏容器 */
+    .navbar{
+        flex-direction: column; /* 从横向改为纵向 */
+        height:auto;/* 高度自适应 */
+        padding:15px 20px;/* 上下内边距增大 */
+        align-items: flex-start; /* 左对齐，给汉堡按钮让位 */
+    }
+
+    /* 移动端汉堡按钮样式 */
+    .hamburger{
+        display: block;;/* 显示汉堡三条杠 */
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        cursor: pointer;/* 放上鼠标变成小手图标 */
+    }
+    .hamburger span{
+        display: block;
+        width: 25px;
+        height: 3px;
+        background: #000;
+        margin: 5px 0;
+        transition: all 0.3s ease;
+    }
+
+    /* Logo调整 */
+    .logo{
+        margin-bottom:15px;
+        width:100%;
+        text-align:left; /* 移动端Logo左对齐 */
+    }
+
+    /* 移动端菜单默认隐藏，激活态显示 */
+    .nav-menu{
+        flex-direction:column;
+        width:100%;
+        text-align:center;
+        display: none; /* 默认隐藏 */
+    }
+    /* 激活态显示菜单 */
+    .nav-menu.active{
+        display: flex;
+    }
+
+    .nav-menu li{
+        margin:8px 0;
+        margin-left:0;
+    }
+    .nav-menu a{
+        display:block;
+        padding:10px 0;
+    }
+}
+
+/*  PC端样式（宽度>768px）*/
+@media(min-width:769px){
+    /* PC端隐藏汉堡按钮 */
+    .hamburger{
+        display: none;
+    }
+}

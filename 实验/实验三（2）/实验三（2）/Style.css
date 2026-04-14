@@ -1,0 +1,86 @@
+{
+	margin: 0;
+	padding: 0;
+	box-sizing:border-box;
+}
+body{
+	font-family:"Microsoft Yahei","SimHei",sans-serif;
+	font-size:16px; /* 基础字体大小 */
+	line-height:1.6;/*行高*/
+	padding:20px;/* 页面内边距 */
+	color:#00ff00;/* 全局文本颜色 */
+	background-color:#ffffff;/* 背景颜色 */
+}
+/* 标题样式:不同标题差异化 */
+h1{
+	color: #aa55ff;
+	font-size:32px;
+	border-bottom:20px;
+}
+h2{
+	color: #ff5500;
+	font-size:24px;
+	margin:15px 0;
+	border-bottom:2px solid #ffff00
+	padding-bottom:5px;
+}
+/* 段落样式 */
+p{
+	text-indent:2em;/* 首行缩进两个字符 */
+	letter-spacing:0.5px;/* 字间距 */
+	margin:8px 0;
+}
+/* 图片样式:圆角,居中,边框 */
+img{
+	width:200px;
+	height:200px;
+	border-radius:50% /* 圆形头像 */
+	border:5px solid #5500ff;
+	box-shadow:0 2px 8px rgba(0,0,0,1);
+}
+/* 链接样式:去下划线,hover状态颜色 */
+a{
+	color:#00ffff;
+	text-decoration:none;/* 去除下划线 */
+	
+}
+a:hover{
+	color: #aaaa00;
+	text-decoration:underline;/* 鼠标悬浮式显示下划线 */
+}
+/* 列表样式:调整间距和符号 */
+ul{
+	margin-left: 2em;
+	margin-top: 10px;
+}
+li{
+	margin:5px 0;
+}
+/* 浮动布局:容器样式 */
+.container{
+	width:800px;/* 固定宽度 */
+	background-color:#00aa7f/* 背景颜色 */
+	padding:20px;
+	border-radius:8px;
+	box-shadow:0 2px 10px rgba(0,0,0,0.05);
+	overflow:hidden;
+	margin:0 auto;
+}
+/* 头像区域:左浮动 */
+.avatar-box{
+	float:left;
+	width:200px;
+	margin-right:30px;
+}
+/* 个人信息区域:左浮动 */
+.info-box{
+	float:left;
+	width:530px;/* 容器宽度800-头像200-间距30-容器内边距20*2-530. */
+}
+.info-box img{
+	width:32px;
+	height:32px;
+	position:absolute;
+	top:20px;
+	left:-40px;
+}
